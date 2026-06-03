@@ -352,7 +352,7 @@ Accede a la UI en: `http://localhost:8080/login/`
 
 ---
 
-## Paso 11 — Configurar claves de seguridad en Airflow
+## Paso 12 — Configurar claves de seguridad en Airflow
 
 ### Generar Fernet Key
 
@@ -393,7 +393,7 @@ docker compose down && docker compose up -d
 
 ---
 
-## Paso 12 — Crear el primer DAG
+## Paso 13 — Crear el primer DAG
 
 Dentro de la carpeta `dags/` que creó Docker automáticamente, crea el archivo [earthquake_pipeline.py](dags/earthquake_pipeline.py):
 
@@ -430,7 +430,7 @@ Este DAG ejecuta Bronze y luego Silver en secuencia, cada 2 minutos.
 
 ---
 
-## Paso 13 — Agregar la capa Gold al DAG
+## Paso 14 — Agregar la capa Gold al DAG
 
 ### Crear conexión en la UI de Airflow
 
@@ -475,7 +475,7 @@ Actualiza también el DAG para incluir las 3 vistas Gold completas (diaria, geog
 
 ---
 
-## Paso 14 — Dashboard en Power BI
+## Paso 15 — Dashboard en Power BI
 
 ### Conectar Power BI a PostgreSQL
 

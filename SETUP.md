@@ -10,8 +10,8 @@
 ## 1 — Clonar el repositorio
 
 ```bash
-git clone <url-del-repositorio>
-cd chile-earthquake-pipeline
+git clone https://github.com/IvanMonroyRojas/earthquake-monitoring-pipeline
+cd earthquake-monitoring-pipeline
 ```
 
 ---
@@ -76,7 +76,7 @@ Dentro de la UI de Airflow: **Admin → Connections → +**
 
 ## 5 — Activar el DAG
 
-En la UI de Airflow, activa el DAG `earthquake_pipeline`. El pipeline corre automáticamente cada 2 minutos ejecutando Bronze → Silver → Gold en secuencia.
+En la UI de Airflow, activa el DAG `earthquake_pipeline`. El pipeline corre automáticamente cada 1 hora ejecutando Bronze → Silver → Gold en secuencia.
 
 Para ejecutar manualmente los scripts fuera de Airflow:
 
@@ -87,9 +87,11 @@ docker compose up transform
 
 ---
 
-## 6 — Conectar Power BI
+## 6 — Dashboard Power BI
 
-Abre Power BI Desktop y conecta a PostgreSQL con los siguientes datos:
+El archivo `.pbix` está incluido en el repositorio. Ábrelo con Power BI Desktop.
+
+Si la conexión a la base de datos no carga automáticamente, actualiza las credenciales en **Transformar datos → Configuración de origen de datos**:
 
 | Campo | Valor |
 |---|---|
@@ -98,5 +100,3 @@ Abre Power BI Desktop y conecta a PostgreSQL con los siguientes datos:
 | Base de datos | `earthquakes_db` |
 | Usuario | `admin` |
 | Contraseña | `admin123` |
-
-Importa las vistas `earthquakes_gold_daily_stats`, `earthquakes_gold_geographic` y `earthquakes_gold_city_stats`.

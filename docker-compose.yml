@@ -63,6 +63,9 @@ services:
       AIRFLOW__LOGGING__REMOTE_LOGGING: 'false'
       AIRFLOW__CORE__HOSTNAME_CALLABLE: airflow.utils.net.get_host_ip_address
 
+      AIRFLOW__CORE__DEFAULT_TIMEZONE: America/Santiago
+      AIRFLOW__WEBSERVER__DEFAULT_UI_TIMEZONE: America/Santiago
+
       DB_HOST: postgres
       DB_NAME: earthquakes_db
       DB_USER: admin
@@ -92,6 +95,9 @@ services:
       AIRFLOW__LOGGING__BASE_LOG_FOLDER: /opt/airflow/logs
       AIRFLOW__LOGGING__REMOTE_LOGGING: 'false'
       AIRFLOW__CORE__HOSTNAME_CALLABLE: airflow.utils.net.get_host_ip_address
+
+      AIRFLOW__CORE__DEFAULT_TIMEZONE: America/Santiago
+      AIRFLOW__WEBSERVER__DEFAULT_UI_TIMEZONE: America/Santiago
 
       DB_HOST: postgres
       DB_NAME: earthquakes_db
